@@ -41,6 +41,15 @@
       "expiresAt": 1795906902328,
       "approvedRole": null,
       "approvedUsername": null
+    },
+    {
+      "id": "ff360c9b9235c057139e1b1c9dfe3292e35ebe1f5fcc4677",
+      "pollSecret": "8c51aac0c55d30f8ae6744d64744c0ac2f3a1b400907a383ac32521aa3aba5a8",
+      "status": "pending",
+      "createdAt": 1795906879219,
+      "expiresAt": 1795906939219,
+      "approvedRole": null,
+      "approvedUsername": null
     }
   ],
   "gameDeletionRequests": []
