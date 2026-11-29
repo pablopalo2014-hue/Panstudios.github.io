@@ -23,43 +23,6 @@
       "createdAt": "2026-11-22T12:52:45.792Z"
     }
   ],
-  "godotRequests": [
-    {
-      "id": "d71fb92d3901dba32bba94c3ad25bde51425685aca41496a",
-      "pollSecret": "6a9f1a493577e7a4b3f6d50b051f0d8dff093ef465782747d80d9900854c9aa5",
-      "status": "pending",
-      "createdAt": 1795906839022,
-      "expiresAt": 1795906899022,
-      "approvedRole": null,
-      "approvedUsername": null
-    },
-    {
-      "id": "58ff035c8b2be4b7219d47626bf1edfc6e9e0550030eba75",
-      "pollSecret": "46c989d2a6ac2d8753f816b819d931cd7d702e219b31b73db6d4773b843ba5e6",
-      "status": "pending",
-      "createdAt": 1795906842328,
-      "expiresAt": 1795906902328,
-      "approvedRole": null,
-      "approvedUsername": null
-    },
-    {
-      "id": "ff360c9b9235c057139e1b1c9dfe3292e35ebe1f5fcc4677",
-      "pollSecret": "8c51aac0c55d30f8ae6744d64744c0ac2f3a1b400907a383ac32521aa3aba5a8",
-      "status": "pending",
-      "createdAt": 1795906879219,
-      "expiresAt": 1795906939219,
-      "approvedRole": null,
-      "approvedUsername": null
-    },
-    {
-      "id": "51e572d5f7e2610a4dc8021d8e4d46eb87a3daf1965684d9",
-      "pollSecret": "50287a9d8aa421f79e1169ba128304ee4bc5732e5acef79ac3a814900360f147",
-      "status": "pending",
-      "createdAt": 1795906883412,
-      "expiresAt": 1795906943412,
-      "approvedRole": null,
-      "approvedUsername": null
-    }
-  ],
+  "godotRequests": [],
   "gameDeletionRequests": []
 }
