@@ -23,17 +23,6 @@
       "createdAt": "2026-11-22T12:52:45.792Z"
     }
   ],
-  "godotRequests": [
-    {
-      "id": "7430d899340490dd334434b80c84ab3baafff8d09c78ee55",
-      "pollSecret": "e43c33f78b6000eddbcc0f0fa6e7b56cd92a3efb4efacb2f00ad86f237c9c369",
-      "status": "approved",
-      "createdAt": 1795950678943,
-      "expiresAt": 1795950738943,
-      "approvedRole": "op_mod",
-      "approvedUsername": "Game_blocks",
-      "approvedAt": 1795950683879
-    }
-  ],
+  "godotRequests": [],
   "gameDeletionRequests": []
 }
